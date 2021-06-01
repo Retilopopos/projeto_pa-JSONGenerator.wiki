@@ -1,0 +1,2 @@
+A instanciação dos objetos é feita no InstatiateObject.
+Esta classe recebe qualquer tipo de objecto. Após a sua receção é verificado o tipo de objecto, se for do tipo MainObject ou ObjectIsArray, usando a KClass, é feita a instanciação recursiva dos objetos adicionando um valor par (string, element) à lista do objeto principal. Se for outro tipo qualquer de objeto é feita a sua instanciação.
