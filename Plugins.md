@@ -1,3 +1,4 @@
+TODO
 * Swt para window
 * tree creation
 * icons plugin
