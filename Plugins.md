@@ -1,4 +1,3 @@
-TODO
 Ao correr o main contido no ficheiro tests1.kt na pastas tests é apresentada uma interface gráfica de visualização do Json. Esta é criada através da biblioteca SWT.
 # Criação da árvore
 É criada uma árvore a partir dos objetos instanciados e criados treeItem para cada objetos. Estes irão estar organizados pela hierarquia encontrada no Json. Esta criação é feita pela função _createTree_ presente na classe _TreeSkeleton_.
